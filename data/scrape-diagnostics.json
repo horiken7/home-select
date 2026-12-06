@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:54:33.594Z",
+  "generatedAt": "2026-12-06T02:19:17.054Z",
   "diagnostics": [
     {
       "source": "UR都市機構",
@@ -23,9 +23,9 @@
     {
       "source": "SUUMO",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "realCount": 8,
-      "needsCheckCount": 0,
+      "needsCheckCount": 1,
       "sourceLinkCount": 0,
       "url": "https://suumo.jp/chintai/fukuoka/sa_fukuoka/"
     },
