@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:30:29.012Z",
+  "generatedAt": "2026-12-11T10:55:28.413Z",
   "diagnostics": [
     {
       "source": "UR都市機構",
@@ -8,7 +8,7 @@
       "realCount": 0,
       "needsCheckCount": 0,
       "sourceLinkCount": 1,
-      "error": "page.evaluate: TypeError: link.href.startsWith is not a function\n    at eval (eval at evaluate (:370:30), <anonymous>:11:49)\n    at Array.filter (<anonymous>)\n    at getLinks (eval at evaluate (:370:30), <anonymous>:11:8)\n    at eval (eval at evaluate (:370:30), <anonymous>:19:23)\n    at Array.map (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:17:8)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+      "error": "page.evaluate: TypeError: link.href.startsWith is not a function\n    at eval (eval at evaluate (:377:30), <anonymous>:11:49)\n    at Array.filter (<anonymous>)\n    at getLinks (eval at evaluate (:377:30), <anonymous>:11:8)\n    at eval (eval at evaluate (:377:30), <anonymous>:19:23)\n    at Array.map (<anonymous>)\n    at eval (eval at evaluate (:377:30), <anonymous>:17:8)\n    at UtilityScript.evaluate (<anonymous>:379:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)",
       "url": "https://www.ur-net.go.jp/chintai/kyushu/fukuoka/result/?area=01&skcs=133&skcs=131&skcs=134&skcs=137&skcs=136&rent_high=100000&walk=15&tdfk=40&todofuken=fukuoka"
     },
     {
