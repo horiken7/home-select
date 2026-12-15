@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:31:16.944Z",
+  "generatedAt": "2026-12-15T15:25:07.842Z",
   "diagnostics": [
     {
       "source": "UR都市機構",
@@ -23,8 +23,8 @@
     {
       "source": "SUUMO",
       "ok": true,
-      "count": 6,
-      "realCount": 6,
+      "count": 7,
+      "realCount": 7,
       "needsCheckCount": 0,
       "sourceLinkCount": 0,
       "url": "https://suumo.jp/chintai/fukuoka/sa_fukuoka/"
@@ -54,7 +54,7 @@
       "realCount": 0,
       "needsCheckCount": 0,
       "sourceLinkCount": 1,
-      "url": "https://safetynet-jutaku.mlit.go.jp/guest/index.php?bot_check_js=ok"
+      "url": "https://safetynet-jutaku.mlit.go.jp/guest/index.php"
     },
     {
       "source": "福岡市 居住支援",
