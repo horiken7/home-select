@@ -1,5 +1,42 @@
 [
   {
+    "title": "サンライトⅠ",
+    "subtitle": "サンライトⅠ 福岡市営地下鉄空港線/西新駅 徒歩8分 福岡県福岡市早良区祖原 築1年 / 8階建 702 号室 7階 7.3 万円 （7,000円） 敷 なし 礼 14.6万 1R 26.13 ㎡ PR",
+    "area": "福岡市早良区",
+    "areaGroup": "fukuoka_city",
+    "type": "private",
+    "layoutMin": 2,
+    "layoutRank": 2,
+    "layoutKind": "LDK",
+    "layoutLabel": "2LDK以上 / 要確認",
+    "rentHint": 7.3,
+    "rentLabel": "7.3万円目安",
+    "walkHint": 8,
+    "walkLabel": "徒歩8分〜",
+    "flexibleRent": false,
+    "flexibleWalk": false,
+    "flexibleLayout": true,
+    "tags": [
+      "一般賃貸",
+      "CHINTAI",
+      "取得画像",
+      "条件要確認"
+    ],
+    "note": "CHINTAIから自動抽出した候補です。管理費込み家賃・入居審査・空室はリンク先で確認してください。",
+    "url": "https://www.chintai.net/fukuoka/area/40130/list/",
+    "subUrl": "https://www.chintai.net/fukuoka/area/40130/list/",
+    "imageUrl": "https://img.chintai.net/awsorg/bk/4000/61/65/000000000556165/041/0000000005561650012_20261224155317119.JPG?fit=inside|360px:268px",
+    "imageLabel": "取得画像",
+    "sourceId": "chintai",
+    "source": "CHINTAI",
+    "qualityIssues": [
+      "間取り要確認"
+    ],
+    "matchStatus": "needs_check",
+    "matchStatusLabel": "条件要確認の候補",
+    "score": 100
+  },
+  {
     "title": "柏原戸建",
     "subtitle": "柏原戸建 福岡県福岡市南区柏原3 ＪＲ博多南線/博多南駅 歩68分 築52年 地上2階建 1階 9.8万円 - - 19.6万円 3LDK 72.47m2 動画 追加 詳細を見るお問い合わせ (無料)",
     "area": "福岡市南区",
