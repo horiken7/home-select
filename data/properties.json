@@ -1,40 +1,37 @@
 [
   {
-    "title": "サンライトⅠ",
-    "subtitle": "サンライトⅠ 福岡市営地下鉄空港線/西新駅 徒歩8分 福岡県福岡市早良区祖原 築1年 / 8階建 702 号室 7階 7.3 万円 （7,000円） 敷 なし 礼 14.6万 1R 26.13 ㎡ PR",
-    "area": "福岡市早良区",
+    "title": "301",
+    "subtitle": "ｾﾝﾄﾗﾙﾒｿﾞﾝ大濠1丁目 301 福岡市営地下鉄空港線/唐人町駅 徒歩11分 福岡県福岡市中央区大濠1丁目 築30年 / 5階建 301 号室 3階 31.5 万円 （35,000円） 敷 なし 礼 63万 3LDK 86.03 ㎡ PR",
+    "area": "福岡市中央区",
     "areaGroup": "fukuoka_city",
     "type": "private",
-    "layoutMin": 2,
-    "layoutRank": 2,
+    "layoutMin": 3,
+    "layoutRank": 3,
     "layoutKind": "LDK",
-    "layoutLabel": "2LDK以上 / 要確認",
-    "rentHint": 7.3,
-    "rentLabel": "7.3万円目安",
-    "walkHint": 8,
-    "walkLabel": "徒歩8分〜",
+    "layoutLabel": "3LDK",
+    "rentHint": 31.5,
+    "rentLabel": "31.5万円目安",
+    "walkHint": 11,
+    "walkLabel": "徒歩11分〜",
     "flexibleRent": false,
     "flexibleWalk": false,
-    "flexibleLayout": true,
+    "flexibleLayout": false,
     "tags": [
       "一般賃貸",
       "CHINTAI",
-      "取得画像",
-      "条件要確認"
+      "取得画像"
     ],
     "note": "CHINTAIから自動抽出した候補です。管理費込み家賃・入居審査・空室はリンク先で確認してください。",
     "url": "https://www.chintai.net/fukuoka/area/40130/list/",
     "subUrl": "https://www.chintai.net/fukuoka/area/40130/list/",
-    "imageUrl": "https://img.chintai.net/awsorg/bk/4000/61/65/000000000556165/041/0000000005561650012_20261224155317119.JPG?fit=inside|360px:268px",
+    "imageUrl": "https://img.chintai.net/awsorg/bk/4000/87/01/000000000028701/041/0000000000287010000_20261225165513436.JPG?fit=inside|360px:268px",
     "imageLabel": "取得画像",
     "sourceId": "chintai",
     "source": "CHINTAI",
-    "qualityIssues": [
-      "間取り要確認"
-    ],
-    "matchStatus": "needs_check",
-    "matchStatusLabel": "条件要確認の候補",
-    "score": 100
+    "qualityIssues": [],
+    "matchStatus": "matched",
+    "matchStatusLabel": "条件に合う実取得物件",
+    "score": 93
   },
   {
     "title": "柏原戸建",
