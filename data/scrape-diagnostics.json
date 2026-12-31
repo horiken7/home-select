@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:54:31.886Z",
+  "generatedAt": "2026-12-31T01:43:39.449Z",
   "diagnostics": [
     {
       "source": "UR都市機構",
@@ -42,8 +42,8 @@
       "source": "CHINTAI",
       "ok": true,
       "count": 1,
-      "realCount": 1,
-      "needsCheckCount": 0,
+      "realCount": 0,
+      "needsCheckCount": 1,
       "sourceLinkCount": 0,
       "url": "https://www.chintai.net/list/city/fukuoka/40130/"
     },
